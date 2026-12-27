@@ -1,6 +1,6 @@
 # MRI scanner offsets in a four-subject development test
 
-The study did not establish how often a single agent passes research tasks. Three earlier submissions failed outside checks, and the files give no held-out verdict for the last fit. On one MRI task, fitting scanner offsets on eight subjects and using vendor medians for resting-state functional MRI raised the development score from 0.3905 to 0.4268. Of 221 features, 54 met the reliability criteria. Only four subjects supplied the development measurements, and those same measurements guided the choice of correction.
+The study did not establish how often a single agent passes research tasks. Three earlier submissions failed outside checks, and the files give no held-out verdict for the last fit. The aggregate results report development scores of 0.3905 with scanner-specific offsets and 0.4268 after the four-subject development comparison guided the choice of vendor medians for resting-state functional MRI. Of 221 features, 54 met the reliability criteria. Only four subjects supplied the development measurements, and those same measurements guided the choice of correction.
 
 ## What is not shown
 
